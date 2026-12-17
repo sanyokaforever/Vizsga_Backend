@@ -21,7 +21,8 @@ const pool = mysql.createPool({
     keepAliveInitialDelay: 0
 });
 
-const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; //email regex validáció
+
 function belepve(token) {       //belépés ellenőrzés és token generálás
 }
 function admin(token, belepve) {        //admin ellenőrzés
