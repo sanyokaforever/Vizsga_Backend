@@ -83,4 +83,4 @@ app.listen(port, 'localhost', () => {
     console.log('A szerver fut itt:', `http://localhost:${port}`);//szerver elérési út
 });
 //alurírott sanyoka
-//trademark 'sanyoka'
+//trademark @sanyokaforever
